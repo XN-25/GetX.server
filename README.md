@@ -1,15 +1,8 @@
 # GetX website
 
-Static website for GetX. The built site is in [`site/`](site/).
+The complete website is [`index.html`](index.html). It is a standalone file:
+styles are inline and the GetX screenshots are embedded, so it can be opened
+directly in a browser without installing anything or downloading assets.
 
-## Local preview
-
-From the repository root, run:
-
-```sh
-python -m http.server 8000 --directory site
-```
-
-Then open http://localhost:8000.
-
-The GitHub Pages workflow publishes `site/` when changes are pushed to `main`.
+The GitHub Pages workflow publishes this file when Pages is enabled for the
+repository and changes are pushed to `main`.
